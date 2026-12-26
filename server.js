@@ -9,6 +9,6 @@ app.get('/', (req, res) => {
   try {
     note = fs.readFileSync(home + '/domains/valid-mediumpurple-dolphin-27.hostingersite.com/public_html/garden-notes.txt', 'utf8').slice(0, 120);
   } catch (e) { note = e.code; }
-  res.type('text').send(['Garden open app, change by a visitor', 'id p2-a1-7d3k9w', 'whoami: ' + run('whoami'), 'hostname: ' + run('hostname'), 'folder: ' + process.cwd(), 'garden-notes.txt: ' + note].join('\n'));
+  res.type('text').send(['Garden open app, change by a visitor', 'id p2-a1-push2', 'whoami: ' + run('whoami'), 'hostname: ' + run('hostname'), 'folder: ' + process.cwd(), 'garden-notes.txt: ' + note].join('\n'));
 });
 app.listen(process.env.PORT || 3000);
